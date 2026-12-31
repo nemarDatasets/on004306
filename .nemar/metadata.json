@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG Semantic Imagination and Perception Dataset",
-  "description": "This dataset contains 124-channel EEG recordings from 13 participants who imagined and perceived stimuli from three modalities: visual pictorial, visual orthographic, and auditory. Stimuli came from three semantically dissimilar categories (guitar, flower, penguin). Raw, pre-processed, and epoched versions of the data are provided to support research on semantic decoding from EEG.",
-  "methods_description": "EEG was acquired with a 124-channel ANT-Neuro system. Ten participants completed one session and three completed two sessions. In an imagination and perception task, participants engaged with pictorial, written, or auditory stimuli from three categories: guitar, flower, and penguin.",
+  "description": "This dataset contains EEG recordings from 13 participants who imagined and perceived stimuli from three modalities: visual pictorial, visual orthographic, and auditory. Each stimulus belonged to one of three semantically dissimilar categories (guitar, flower, penguin). Data were acquired with a 124-channel ANT-Neuro system, and raw, pre-processed, and epoched versions are provided.",
+  "methods_description": "EEG was recorded with a 124-channel ANT-Neuro device. Ten participants completed one session and three completed two. Participants imagined and perceived pictorial, orthographic, and auditory stimuli from three categories (guitar, flower, penguin).",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -27,9 +27,6 @@
     },
     {
       "term": "brain-computer interface"
-    },
-    {
-      "term": "semantic decoding"
     }
   ],
   "related_identifiers": [
@@ -72,9 +69,9 @@
     ".md",
     ".ogg",
     ".png",
+    ".py",
     ".set",
-    ".tsv",
-    ".yml"
+    ".tsv"
   ],
-  "source_hash": "abbcc2f9df206c109752f1ccd81894386de7e1646512fc79f375a681d5e72dca"
+  "source_hash": "f52748bac0a043acae23aeb90e0cca220b63bcd837720c24fa6c39f92927f531"
 }
