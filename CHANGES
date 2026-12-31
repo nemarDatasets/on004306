@@ -1,3 +1,13 @@
+1.0.3 2026-10-27
+  - NEMAR dataset_description.json Version 1.0.0 -> 1.0.3.
+  - Use 1.0.3 so this revision is newer than the inherited 1.0.2 CHANGES entry; preserve all earlier history.
+  - Normalize zero-padding of 10 participant IDs to their existing, uniquely matching subject folders;
+    all 12 rows and every non-ID value remain unchanged. Remove empty Levels dictionaries from
+    participant_id, vviq and bais metadata (these fields are not enumerations with zero permitted values).
+    Preserve the exact original table and schema under sourcedata/participant-metadata-before-normalization/.
+  - Move 15 existing annexed FDT files next to their EEGLAB SET files under BIDS basenames. Signal bytes and annex keys are unchanged.
+  - Record original paths, expected sizes and annex keys in code/fix-20261019-manifest.json. All 15 sizes, full-file SHA256 annex keys, and EEGDash-local/MNE-BIDS first/last-second reads were verified on Expanse compute nodes. No raw content is stored in git.
+
 1.0.2 2023-09-27
   - added .fdt files
 1.0.1 2023-02-14
